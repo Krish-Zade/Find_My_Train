@@ -48,7 +48,7 @@ git clone https://github.com/Krish-Zade/Find-My-Train.git
 
 **Krish Zade**
 
-[GitHub](https://github.com/Krish-Zade) | [LinkedIn](www.linkedin.com/in/krish-zade)
+[GitHub](https://github.com/Krish-Zade) | [LinkedIn](www.linkedin.com/in/krish-zade/)
 
 ---
 
